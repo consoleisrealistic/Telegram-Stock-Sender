@@ -1,3 +1,5 @@
+
+
 # Telegram Message Automation with Telethon
 
 ## Description
@@ -17,7 +19,7 @@ This Python script utilizes the Telethon library to send predefined messages to 
     pip install Telethon
     ```
 
-2. Get your `api_id` and `api_hash` from the Telegram Developer website.
+2. Get your `api_id` and `api_hash` from the Telegram Developer website, then update the `api_id` and `api_hash` variables in the script.
 > Go to https://my.telegram.org/auth and log in.
 > After logging in, click on "API development tools".
 > Create a new application or select an existing one to get the api_id and api_hash.
